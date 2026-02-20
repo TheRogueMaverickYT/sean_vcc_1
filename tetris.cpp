@@ -1,4 +1,4 @@
-// tetris.cpp
+// tetris.cpp - Play Tetris in the terminal
 // Minimal terminal Tetris using ncurses
 // Compile: g++ tetris.cpp -std=c++17 -lncurses -O2 -o tetris
 
