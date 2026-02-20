@@ -56,7 +56,7 @@ int main() {
         pauseMs(350);
     }
 
-    typePrint(MAG "Then Psycho finds an abandoned sock." RST, 28);
+    typePrint(MAG ("Then Psycho finds an abandoned sock.") RST, 28);
     pauseMs(400);
     typePrint("He stares at it. He pounces. The sock trembles under his tiny reign.", 28);
     pauseMs(500);
