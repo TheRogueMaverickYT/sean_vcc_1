@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/seanpage/Documents/GitHub/sean_vcc_1",
+      "program": "/Users/seanpage/Documents/GitHub/sean_vcc_1/build/Debug/outDebug"
+    }
+  ]
+}
